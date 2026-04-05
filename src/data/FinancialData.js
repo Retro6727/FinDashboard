@@ -1,0 +1,72 @@
+export const monthlyData = [
+  { month: 'Jan 2025', balance: 25000, income: 35000, expenses: 10000 },
+  { month: 'Feb 2025', balance: 20000, income: 35000, expenses: 15000 },
+  { month: 'Mar 2025', balance: 26000, income: 37000, expenses:  9000 },
+  { month: 'Apr 2025', balance: 26500, income: 35000, expenses:  8500 },
+  { month: 'May 2025', balance: 20000, income: 35000, expenses: 15000 },
+  { month: 'Jun 2025', balance: 27500, income: 35000, expenses: 10000 },
+  { month: 'Jul 2025', balance: 28000, income: 40000, expenses: 12000 },
+  { month: 'Aug 2025', balance: 28500, income: 40000, expenses: 15000 },
+  { month: 'Sep 2025', balance: 29000, income: 40000, expenses:  5000 },
+  { month: 'Oct 2025', balance: 29500, income: 55000, expenses:  5000 },
+  { month: 'Nov 2025', balance: 30000, income: 55000, expenses: 25000 },
+  { month: 'Dec 2025', balance: 30500, income: 55000, expenses: 19000 },
+];
+
+// Pre-computed totals for summary cards
+export const totals = {
+  balance:  monthlyData.at(-1).balance,
+  income:   monthlyData.reduce((s, d) => s + d.income,   0),
+  expenses: monthlyData.reduce((s, d) => s + d.expenses, 0),
+};
+
+// Pie chart — aggregate expenses by quarter for breakdown
+export const spendingData = [
+  { name: 'Q1 Expenses', value: 10000 + 15000 + 9000  },
+  { name: 'Q2 Expenses', value:  8500 + 15000 + 10000 },
+  { name: 'Q3 Expenses', value: 12000 + 15000 +  5000 },
+  { name: 'Q4 Expenses', value:  5000 + 25000 + 19000 },
+];
+
+export const transactions = [
+  { id: 1,  date: '2025-01-05', description: 'Salary',           category: 'Income',        type: 'income',  amount:  35000 },
+  { id: 2,  date: '2025-01-12', description: 'Rent Payment',     category: 'Housing',       type: 'expense', amount: -5000  },
+  { id: 3,  date: '2025-01-18', description: 'Grocery Store',    category: 'Food',          type: 'expense', amount: -820   },
+  { id: 4,  date: '2025-01-25', description: 'Electricity Bill', category: 'Utilities',     type: 'expense', amount: -310   },
+  { id: 5,  date: '2025-02-05', description: 'Salary',           category: 'Income',        type: 'income',  amount:  35000 },
+  { id: 6,  date: '2025-02-10', description: 'Netflix',          category: 'Entertainment', type: 'expense', amount: -499   },
+  { id: 7,  date: '2025-02-14', description: 'Restaurant',       category: 'Food',          type: 'expense', amount: -1200  },
+  { id: 8,  date: '2025-02-20', description: 'Fuel',             category: 'Transport',     type: 'expense', amount: -430   },
+  { id: 9,  date: '2025-03-05', description: 'Salary',           category: 'Income',        type: 'income',  amount:  37000 },
+  { id: 10, date: '2025-03-08', description: 'Doctor Visit',     category: 'Healthcare',    type: 'expense', amount: -270   },
+  { id: 11, date: '2025-03-15', description: 'Rent Payment',     category: 'Housing',       type: 'expense', amount: -5000  },
+  { id: 12, date: '2025-03-22', description: 'Freelance Work',   category: 'Income',        type: 'income',  amount:  8000  },
+  { id: 13, date: '2025-04-05', description: 'Salary',           category: 'Income',        type: 'income',  amount:  35000 },
+  { id: 14, date: '2025-04-11', description: 'Gym Membership',   category: 'Healthcare',    type: 'expense', amount: -850   },
+  { id: 15, date: '2025-04-19', description: 'Grocery Store',    category: 'Food',          type: 'expense', amount: -950   },
+  { id: 16, date: '2025-04-28', description: 'Uber',             category: 'Transport',     type: 'expense', amount: -320   },
+  { id: 17, date: '2025-05-05', description: 'Salary',           category: 'Income',        type: 'income',  amount:  35000 },
+  { id: 18, date: '2025-05-13', description: 'Online Course',    category: 'Education',     type: 'expense', amount: -1500  },
+  { id: 19, date: '2025-05-21', description: 'Electricity Bill', category: 'Utilities',     type: 'expense', amount: -290   },
+  { id: 20, date: '2025-05-30', description: 'Dividend',         category: 'Income',        type: 'income',  amount:  2500  },
+  { id: 21, date: '2025-06-05', description: 'Salary',           category: 'Income',        type: 'income',  amount:  35000 },
+  { id: 22, date: '2025-06-09', description: 'Restaurant',       category: 'Food',          type: 'expense', amount: -670   },
+  { id: 23, date: '2025-06-17', description: 'Rent Payment',     category: 'Housing',       type: 'expense', amount: -5000  },
+  { id: 24, date: '2025-06-25', description: 'Spotify',          category: 'Entertainment', type: 'expense', amount: -199   },
+  { id: 25, date: '2025-07-05', description: 'Salary',           category: 'Income',        type: 'income',  amount:  40000 },
+  { id: 26, date: '2025-07-14', description: 'Flight Tickets',   category: 'Transport',     type: 'expense', amount: -4500  },
+  { id: 27, date: '2025-07-22', description: 'Hotel Stay',       category: 'Housing',       type: 'expense', amount: -3200  },
+  { id: 28, date: '2025-07-30', description: 'Freelance Work',   category: 'Income',        type: 'income',  amount:  6000  },
+  { id: 29, date: '2025-08-05', description: 'Salary',           category: 'Income',        type: 'income',  amount:  40000 },
+  { id: 30, date: '2025-08-12', description: 'Grocery Store',    category: 'Food',          type: 'expense', amount: -1100  },
+  { id: 31, date: '2025-09-05', description: 'Salary',           category: 'Income',        type: 'income',  amount:  40000 },
+  { id: 32, date: '2025-09-18', description: 'Internet Bill',    category: 'Utilities',     type: 'expense', amount: -899   },
+  { id: 33, date: '2025-10-05', description: 'Salary',           category: 'Income',        type: 'income',  amount:  55000 },
+  { id: 34, date: '2025-10-20', description: 'Stock Dividend',   category: 'Income',        type: 'income',  amount:  4500  },
+  { id: 35, date: '2025-11-05', description: 'Salary',           category: 'Income',        type: 'income',  amount:  55000 },
+  { id: 36, date: '2025-11-11', description: 'Black Friday',     category: 'Shopping',      type: 'expense', amount: -8500  },
+  { id: 37, date: '2025-11-25', description: 'Rent Payment',     category: 'Housing',       type: 'expense', amount: -5000  },
+  { id: 38, date: '2025-12-05', description: 'Salary',           category: 'Income',        type: 'income',  amount:  55000 },
+  { id: 39, date: '2025-12-15', description: 'Christmas Gifts',  category: 'Shopping',      type: 'expense', amount: -6200  },
+  { id: 40, date: '2025-12-31', description: 'Year End Bonus',   category: 'Income',        type: 'income',  amount:  15000 },
+];

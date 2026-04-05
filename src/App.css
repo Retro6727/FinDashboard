@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Bungee+Inline&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+:root{
+  width: 100%;
+  background-color: #fefcfc;
+  font-family: 'Montserrat', sans-serif;
+}
+
+h1{
+  font-family: 'ubuntu', sans-serif;
+}
+
+h2{
+  font-family:  'Bungee Inline', cursive;
+  text-align: left;
+  font-size: 40px;
+  color: rgb(80, 190, 7);
+}
+
+.cards-container{
+  display: flex;
+  gap:46px;
+  flex-direction: row;
+  padding: 25px;
+  z-index: 1;
+  position: relative;
+  justify-content: center;
+}
+
+.custom-card{
+  display: flex;
+  flex: 1 1 200px;
+      max-width: 260px;
+      background: rgba(140, 148, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 20px;
+      padding: 32px 28px;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      box-shadow: 0 8px 32px rgba(0,0,0,0.4), inset 0 1px 0 rgba(255,255,255,0.1);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.custom-card .card-body{
+  color: rgb(73, 104, 228);
+}
+
+.custom-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 16px 48px rgba(218, 214, 214, 0.5), inset 0 1px 0 rgba(255,255,255,0.15);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: #4a95ad;
+  color: white;
+}
+
+thead {
+  background-color: #357f94;
+}
+
+th, td {
+  border: 1px solid rgba(133, 117, 117, 0.6);
+  padding: 10px;
+  text-align: center;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #5aa7bf;
+}
+
+tbody tr:hover {
+  background-color: #2f6f80;
+  cursor: pointer;
+}
