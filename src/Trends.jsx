@@ -1,6 +1,6 @@
 import React from 'react';
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer } from 'recharts';
-import { monthlyData } from './data/financialData';
+import { monthlyData } from './data/FinancialData';
 
 const data = monthlyData;
 
